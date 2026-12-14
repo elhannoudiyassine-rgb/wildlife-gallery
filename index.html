@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wildlife Photo Gallery</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="gallery.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Wildlife Photo Gallery</h1>
+  </header>
+
+  <main>
+    <div id="image">Hover over an image below to display here.</div>
+
+    <div class="gallery">
+      <img class="preview" src="https://commons.wikimedia.org/wiki/Special:FilePath/Lion_waiting_in_Namibia.jpg?width=600" alt="Male lion with a thick mane resting in tall golden grass in Namibia" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+      <img class="preview" src="https://commons.wikimedia.org/wiki/Special:FilePath/Giant_Panda_2004-03-2.jpg?width=600" alt="Giant panda sitting among green leaves and chewing on bamboo stalks" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+      <img class="preview" src="https://commons.wikimedia.org/wiki/Special:FilePath/Vulpes_vulpes_ssp_fulvus.jpg?width=600" alt="Red fox with an orange coat standing alert in a grassy field" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+      <img class="preview" src="https://commons.wikimedia.org/wiki/Special:FilePath/Bengal_tiger_(Panthera_tigris_tigris)_female_3_crop.jpg?width=600" alt="Female Bengal tiger with bold black stripes looking straight ahead" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+      <img class="preview" src="https://commons.wikimedia.org/wiki/Special:FilePath/Penguin_in_Antarctica_jumping_out_of_the_water.jpg?width=600" alt="Penguin leaping out of icy Antarctic water onto the edge of the ice" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+      <img class="preview" src="https://commons.wikimedia.org/wiki/Special:FilePath/Polar_Bear_-_Alaska_(cropped).jpg?width=600" alt="White polar bear walking across snowy ground on the coast of Alaska" onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+    </div>
+  </main>
+
+  <footer>
+    <p>Photos from Wikimedia Commons</p>
+  </footer>
+</body>
+</html>
